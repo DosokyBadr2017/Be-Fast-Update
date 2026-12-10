@@ -1,32 +1,6 @@
 {
   "version": "0.1.0",
   "files": [
-    {"path": ".git/COMMIT_EDITMSG", "size": 26, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/COMMIT_EDITMSG"},
-    {"path": ".git/config", "size": 253, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/config"},
-    {"path": ".git/description", "size": 73, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/description"},
-    {"path": ".git/HEAD", "size": 21, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/HEAD"},
-    {"path": ".git/hooks/applypatch-msg.sample", "size": 478, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/hooks/applypatch-msg.sample"},
-    {"path": ".git/hooks/commit-msg.sample", "size": 1972, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/hooks/commit-msg.sample"},
-    {"path": ".git/hooks/fsmonitor-watchman.sample", "size": 4611, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/hooks/fsmonitor-watchman.sample"},
-    {"path": ".git/hooks/post-update.sample", "size": 189, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/hooks/post-update.sample"},
-    {"path": ".git/hooks/pre-applypatch.sample", "size": 424, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/hooks/pre-applypatch.sample"},
-    {"path": ".git/hooks/pre-commit.sample", "size": 1649, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/hooks/pre-commit.sample"},
-    {"path": ".git/hooks/pre-merge-commit.sample", "size": 416, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/hooks/pre-merge-commit.sample"},
-    {"path": ".git/hooks/pre-push.sample", "size": 1374, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/hooks/pre-push.sample"},
-    {"path": ".git/hooks/pre-rebase.sample", "size": 4898, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/hooks/pre-rebase.sample"},
-    {"path": ".git/hooks/pre-receive.sample", "size": 544, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/hooks/pre-receive.sample"},
-    {"path": ".git/hooks/prepare-commit-msg.sample", "size": 1492, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/hooks/prepare-commit-msg.sample"},
-    {"path": ".git/hooks/push-to-checkout.sample", "size": 2783, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/hooks/push-to-checkout.sample"},
-    {"path": ".git/hooks/sendemail-validate.sample", "size": 2308, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/hooks/sendemail-validate.sample"},
-    {"path": ".git/hooks/update.sample", "size": 3650, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/hooks/update.sample"},
-    {"path": ".git/index", "size": 145, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/index"},
-    {"path": ".git/info/exclude", "size": 240, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/info/exclude"},
-    {"path": ".git/logs/HEAD", "size": 183, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/logs/HEAD"},
-    {"path": ".git/logs/refs/heads/main", "size": 183, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/logs/refs/heads/main"},
-    {"path": ".git/objects/4d/556cef35c4e65bb2fe17e373856eb828dcfa28", "size": 56, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/objects/4d/556cef35c4e65bb2fe17e373856eb828dcfa28"},
-    {"path": ".git/objects/4e/f00c44c413527e22fe0ee6cb115cb8a46dc377", "size": 42482585, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/objects/4e/f00c44c413527e22fe0ee6cb115cb8a46dc377"},
-    {"path": ".git/objects/e8/cc2b55eb6f45ac4b499b6c41255b5e5f165e99", "size": 148, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/objects/e8/cc2b55eb6f45ac4b499b6c41255b5e5f165e99"},
-    {"path": ".git/refs/heads/main", "size": 41, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/.git/refs/heads/main"},
     {"path": "Be Fast.exe", "size": 109317776, "url": "https://github.com/DosokyBadr2017/Be-Fast-Update/releases/download/0.1.0/Be%20Fast.exe"}
   ]
 }
