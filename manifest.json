@@ -1,6 +1,7 @@
 {
   "version": "0.2.0",
   "files": [
-    {"path": "Be Fast.exe", "size": 109317776}
+    {"path": "Be Fast.exe", "size": 109317776},
+    {"path": "New Text Document.txt", "size": 0}
   ]
 }
